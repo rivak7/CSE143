@@ -34,8 +34,21 @@ public static void addTo(Map<String, Set<String>> friends, String name1, String 
         friends.put(name1, theFriends);
         theFriends.add(name2);
     } else {
-        friends.get(name1).add(name2);
+        Set<String> theFriends = friends.get(name1);
+        theFriends.add(name2);
     }
+
+    System.out.println("friends " + friends);
+}
+```
+
+Note that we can simplify this code considerably:
+```java
+public static void addTo(Map<String, Set<String>> friends, String name1, String name2) {
+    if (!friends.containsKey(name1)) {
+        friends.put(name1, new TreeSet<>()); // type inference is done from the method header
+    }
+    friends.get(name1).add(name2);
 
     System.out.println("friends " + friends);
 }
