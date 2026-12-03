@@ -1,4 +1,4 @@
-# Comparable Interface & Generic Binary Search Tree (11/20)
+# Comparable Interface & Generic BST (11/20)
 
 The final exam will have a 20-point question which asks us to write a complete class.
 

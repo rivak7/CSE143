@@ -1,4 +1,4 @@
-# Implementing ArrayIntList
+# Implementing ArrayIntList (9/30, 10/2)
 
 ## Fields and constructors
 An object encapsulates **state** (its data, stored in fields) and exposes **behavior** (its methods).
