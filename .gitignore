@@ -2,3 +2,4 @@
 *.class
 hw*/
 sec*/
+.sdkmanrc
